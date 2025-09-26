@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 40px;
+}
+nav {
+    text-align: center;
+    background: #333;
+    padding: 1em;
+    margin: 30px 0;
+}
+nav a {
+    position: center;
+    margin: 0 20px; 
+    text-align: center;
+    color: #fff;        
+    text-decoration: none;
+}
+.content {
+    background-color: acqua;
+    position: center;
+    text-align: center;
+}
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 53vh; 
+    flex-direction: column;
+}
+footer {    
+    background: #eee;
+    text-align: center;
+    padding: 1em;
+    position: center;
+}
